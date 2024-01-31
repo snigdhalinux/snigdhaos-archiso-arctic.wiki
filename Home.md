@@ -13,9 +13,9 @@ Let's get a fresh start with our documentation, wiki and journey :)
 
 
 ## Download: Let's Download The ISO file.
-Downloading Snigdha OS Iso File is very easy. You don't need to go for a coffee break while you're downloading the ISO. The ISO file is only of 1.84 GB. It will take 5-10 mins depending on your internet connection. First click on the link `SnigdhaOS.Org`
+Downloading Snigdha OS Iso File is very easy. You don't need to go for a coffee break while you're downloading the ISO. The ISO file is only of 1.84 GB. It will take 5-10 mins depending on your internet connection. First click on the link `snigdhaos.org`
 
-[SnigdhaOS.Org](https://snigdhaos.org/)
+[snigdhaos.org](https://snigdhaos.org/)
 
 Here you will find an interface like this:
 ![image](https://github.com/snigdhalinux/snigdhaos-archiso-arctic/assets/148610067/d461b8e0-28cc-4dee-a480-5274716de100)
